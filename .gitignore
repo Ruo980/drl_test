@@ -1,0 +1,40 @@
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Results (可选，根据需要决定是否忽略)
+results/
+
+# Data
+*.csv
+*.h5
+*.pkl
+
+# Other
+*.zip
+*.tar.gz
+*.tar.bz2
+*.rar
